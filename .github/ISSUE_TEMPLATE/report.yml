@@ -1,0 +1,67 @@
+name: How did it go on my phone?
+description: Tell us if a tool worked, failed, or if the site got your phone wrong.
+title: "Report: "
+labels: [report]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Reports that a tool worked are just as useful as reports that it didn't.
+
+        This page is public. Please don't post your serial number, IMEI, or anything else personal. Links only, so no APKs, zips, or other files. And please don't post a security bug that isn't public yet.
+
+        If the tool itself has a bug, its own GitHub page is the best place for that (we don't make any of these tools).
+  - type: input
+    id: tool
+    attributes:
+      label: Which tool?
+      description: The name shown on the site, or its GitHub link.
+      placeholder: Root-My-Galaxy
+    validations:
+      required: true
+  - type: dropdown
+    id: outcome
+    attributes:
+      label: What happened?
+      options:
+        - It worked, I got root
+        - It ran, but I didn't get root
+        - The phone crashed or rebooted
+        - The tool said my phone isn't supported
+        - I didn't run it, but the site's result looks wrong
+    validations:
+      required: true
+  - type: input
+    id: details
+    attributes:
+      label: Your phone
+      description: Use the "Copy my details" button on the tool's card and paste it here. You can also type it in. The model, Android version, security patch, and full kernel version matter the most.
+      placeholder: Samsung SM-S942U, Android 16, patch 2026-11-01, kernel 6.12.30-android16-5-..., build S942U...
+    validations:
+      required: true
+  - type: input
+    id: tool-version
+    attributes:
+      label: Tool version
+      placeholder: v1.5
+  - type: dropdown
+    id: site-result
+    attributes:
+      label: What did the site say?
+      options:
+        - Likely works
+        - Might work
+        - Won't work
+        - The tool wasn't listed
+        - I didn't check the site
+  - type: input
+    id: proof
+    attributes:
+      label: Link that backs this up
+      description: An issue, a forum post, or a line in the tool's source. Not required, but it helps us fix things faster.
+      placeholder: https://github.com/...
+  - type: textarea
+    id: notes
+    attributes:
+      label: Anything else?
+      description: How many tries it took, error messages, or what the site should have said. Text and links only, please.

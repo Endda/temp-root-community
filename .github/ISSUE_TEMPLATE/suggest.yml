@@ -1,0 +1,48 @@
+name: Suggest a tool or CVE
+description: Found a temporary root tool or a public exploit we don't list yet? Send it over.
+title: "Suggestion: "
+labels: [suggestion]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Please search the open and closed issues first, since someone may have already sent it in.
+
+        Public links only. Don't attach APKs, zips, or exploit files, and please don't post a security bug that isn't public yet. This page is public, so that one needs to go to Google or the phone's manufacturer.
+  - type: input
+    id: link
+    attributes:
+      label: Link
+      description: The tool's GitHub page, or the public advisory if this is only a CVE.
+      placeholder: https://github.com/...
+    validations:
+      required: true
+  - type: input
+    id: cves
+    attributes:
+      label: Which exploit or CVE does it use?
+      placeholder: CVE-2026-43499 (GhostLock)
+  - type: input
+    id: devices
+    attributes:
+      label: Which phones and Android versions does it support?
+      placeholder: Galaxy S24 series, Android 14 to 16
+  - type: input
+    id: confirmed
+    attributes:
+      label: A phone it has worked on
+      description: Yours, or a link to someone else's report. This counts for a lot when a project is new or doesn't have many stars.
+      placeholder: Galaxy S24 (SM-S921B), patch 2026-10-01
+  - type: dropdown
+    id: releases
+    attributes:
+      label: Does it have a release you can download from GitHub?
+      options:
+        - "Yes"
+        - "No, it has to be built from source"
+        - Not sure
+  - type: textarea
+    id: notes
+    attributes:
+      label: Anything else?
+      description: Text and links only, please.

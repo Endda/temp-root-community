@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Check your phone
+    url: https://root.staleandroid.com
+    about: See which temporary root tools can work on your phone.
+  - name: Report a security bug that isn't public yet
+    url: https://bughunters.google.com/
+    about: Please don't post it here. Send it to Google, or to your phone's manufacturer.
