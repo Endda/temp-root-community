@@ -8,8 +8,9 @@ But that only goes so far. I can't test every phone, so this is where you can he
 
 - [How did it go on my phone?](https://github.com/Endda/temp-root-community/issues/new?template=report.yml) Tell us if a tool worked, failed, or if the site got your phone wrong. It's just as helpful to hear that something worked.
 - [Suggest a tool or CVE](https://github.com/Endda/temp-root-community/issues/new?template=suggest.yml) Send over a tool or a public exploit that isn't on the site yet.
+- [Suggest a new device](https://github.com/Endda/temp-root-community/issues/new?template=device.yml) Can't find your phone or tablet on the site? Send me its name and model number.
 
-You'll need a GitHub account for both. Issues here are public, so please leave out your serial number, IMEI, and anything else personal.
+You'll need a GitHub account for all of these. Issues here are public, so please leave out your serial number, IMEI, and anything else personal.
 
 ## What gets listed
 

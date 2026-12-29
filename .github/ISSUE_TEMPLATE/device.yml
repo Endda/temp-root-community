@@ -1,0 +1,54 @@
+name: Suggest a new device
+description: Can't find your phone or tablet on the site? Send it over.
+title: "Device: "
+labels: [device]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Before you post, try searching the site for the model number as well as the name. The same phone can have a few different model numbers, depending on where it was sold.
+
+        This page is public. Please don't post your serial number, IMEI, or anything else personal.
+  - type: input
+    id: name
+    attributes:
+      label: Brand and name
+      placeholder: Samsung Galaxy S24
+    validations:
+      required: true
+  - type: input
+    id: model
+    attributes:
+      label: Model number
+      description: It's in Settings -> About phone. If you know of others for the same phone, add those too.
+      placeholder: SM-S921N
+    validations:
+      required: true
+  - type: input
+    id: chip
+    attributes:
+      label: Chip
+      description: The processor, if you know it. Some phones use a different one in each country.
+      placeholder: Exynos 2400
+  - type: input
+    id: android
+    attributes:
+      label: Android version and security patch
+      placeholder: Android 16, patch 2026-11-01
+  - type: input
+    id: kernel
+    attributes:
+      label: Kernel version
+      description: The full line from Settings -> About phone -> Software information (or Android version on some phones).
+      placeholder: 6.1.145-android14-11-...
+  - type: input
+    id: link
+    attributes:
+      label: Link to its specs
+      description: The manufacturer's page or GSMArena works great.
+      placeholder: https://www.gsmarena.com/...
+  - type: textarea
+    id: notes
+    attributes:
+      label: Anything else?
+      description: Text and links only, please.
